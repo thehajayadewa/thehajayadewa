@@ -1,65 +1,108 @@
-# Hi 👋, I'm Thedara Jayadewa
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/DEVELOPER_LEVEL-16-00F0FF?style=for-the-badge&logo=cpu&logoColor=00F0FF" alt="Level"/>
-  <img src="https://img.shields.io/badge/SECTOR-SRI_LANKA_🪐-BD00FF?style=for-the-badge&logo=planetscale&logoColor=BD00FF" alt="Sector"/>
-  <img src="https://img.shields.io/badge/THREAT_LEVEL-MAXIMUM_🔥-FF0055?style=for-the-badge" alt="Threat"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0014,50:5a189a,100:e0aaff&height=220&section=header&text=NEXUS-MIND&fontSize=55&fontColor=e0aaff&animation=fadeIn&fontAlignY=38&desc=Digital%20Reality%20%26%20Focus%20Technology%20Architect&descAlignY=58&descSize=18" width="100%"/>
 
-> **STATUS:** BUILDING THE FUTURE OF DIGITAL REALITY & FOCUS TECHNOLOGY
-> _"Engineering premium digital interfaces and custom intelligent ecosystems."_
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=%3E+System+Initializing...;%3E+Frontend+Developer+%2B+AI+Integration;%3E+Currently+Building%3A+NEXUS-MIND;%3E+Status%3A+ONLINE" alt="Typing SVG" />
 
----
+<br/>
 
-### 🛡️ [ SYSTEM OVERVIEW ]
-A 16-year-old Elite Full-Stack & Systems Architect operating from Sri Lanka. Specialized in structuring low-latency digital ecosystems, complex cognitive interfaces, and algorithmic sound synthesis.
+<img src="https://img.shields.io/badge/LOCATION-SRI_LANKA-9d4edd?style=for-the-badge&labelColor=0a0014" />
+<img src="https://img.shields.io/badge/FOCUS-AI_%26_FRONTEND-c77dff?style=for-the-badge&labelColor=0a0014" />
+<img src="https://img.shields.io/badge/STATUS-BUILDING_THE_FUTURE-e0aaff?style=for-the-badge&labelColor=0a0014" />
 
----
+</div>
 
-### 🧠 [ ACTIVE ANOMALIES & CORES ]
+<br/>
 
-* **⚡ DEPLOYMENT 01: NEXUS-MIND**
-  * **STAGE:** `ACTIVE DEVELOPMENT`
-  * **DETAILS:** An advanced neural interface engineered to decode and manifest sound frequency patterns based on brainwave simulation algorithms using Deep Python Audio Architecture.
+<table align="center" border="0">
+<tr>
+<td width="60%" valign="top">
 
-* **🪐 DEPLOYMENT 02: DOLIX SANDBOX CORE**
-  * **STAGE:** `BLUEPRINT PROTOCOL`
-  * **DETAILS:** A high-tier multi-threaded infrastructure designed for full data integrity routing, isolated runtime anomalies, and high-performance hybrid databases (PostgreSQL/MongoDB).
+### ⚡ SYSTEM.LOG — About Me
 
----
+```yaml
+name: Thedara Jayadewa
+role: Next-Gen Frontend Developer & Tech Entrepreneur
+origin: Sri Lanka
+current_build: NEXUS-MIND
+learning:
+  - Python Audio Architecture
+  - Advanced Next.js
+  - Modern AI Ecosystems
+looking_to_collab: DOLIX Sandbox Core
+contact: tech86460@gmail.com
+```
 
-### 🛠️ [ TECHNOLOGY MATRIX ]
+> "Exploring the edge where AI, focus technology, and digital reality intersect."
 
-* **CORE LANGUAGES:** `Python` | `C++` | `JavaScript`
-* **VISUAL ENGINEERING:** `HTML5` | `CSS3` | `React.js` | `Vue.js` | `Tailwind CSS` | `GSAP Motion`
-* **BACKEND & CLOUD DATA:** `Node.js` | `Express.js` | `MongoDB`
+</td>
+<td width="40%" valign="top" align="center">
 
-📬 **SECURE COMM LINK:** tech86460@gmail.com
+<img src="https://profile-counter.glitch.me/thehajayadewa/count.svg" width="100%"/>
 
----
+</td>
+</tr>
+</table>
 
-### 📊 [ USER RANK & METRICS ]
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thehajayadewa&theme=radical&column=7&margin-w=15&no-bg=true" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thehajayadewa&show_icons=true&theme=radical&bg_color=0D1117&hide_border=true&title_color=00F0FF&icon_color=BD00FF&text_color=ffffff" alt="Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thehajayadewa&theme=radical&background=0D1117&hide_border=true&sideNums=00F0FF&stroke=BD00FF&ring=FF0055&fire=FF0055" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thehajayadewa&layout=compact&theme=radical&bg_color=0D1117&hide_border=true&title_color=FF0055&text_color=ffffff" alt="Languages" />
-</p>
-
----
+<br/>
 
 <div align="center">
-  <code>SYSTEM STATUS: ONLINE | SECURE LOGS RECORDED</code>
-  <br/><br/>
-  <img src="https://profile-counter.glitch.me/thehajayadewa/count.svg" alt="Metrics Counter" />
+
+### 🧬 TECH.STACK
+
+<img src="https://skillicons.dev/icons?i=py,js,react,reactnative,nodejs,html,css,tailwind,cpp,arduino,mongodb,git,linux,figma,framer,unity,sklearn&theme=dark&perline=9" />
+
 </div>
+
+<br/>
+
+<div align="center">
+
+### 📡 LIVE.STATS
+
+<img src="https://github-readme-stats.vercel.app/api?username=thehajayadewa&show_icons=true&theme=radical&hide_border=true&bg_color=0d0221&title_color=e0aaff&icon_color=c77dff&text_color=ffffff" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=thehajayadewa&theme=radical&hide_border=true&background=0D0221&ring=C77DFF&fire=E0AAFF&currStreakLabel=E0AAFF" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thehajayadewa&layout=compact&theme=radical&hide_border=true&bg_color=0d0221&title_color=e0aaff&text_color=ffffff" width="49%"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🏆 ACHIEVEMENTS.EXE
+
+<img src="https://github-profile-trophy.vercel.app/?username=thehajayadewa&theme=radical&no-frame=true&row=1&margin-w=15&column=6" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🐍 CONTRIBUTION.GRID — Live Feed
+
+<!--START_SECTION:snake-->
+<img src="https://raw.githubusercontent.com/thehajayadewa/thehajayadewa/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+<!--END_SECTION:snake-->
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🔗 CONNECT
+
+<a href="mailto:tech86460@gmail.com"><img src="https://img.shields.io/badge/Gmail-9d4edd?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e0aaff,50:5a189a,100:0a0014&height=100&section=footer" width="100%"/>
+
+</div>
+
+  
