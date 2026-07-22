@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/AGE-16-c77dff?style=for-the-badge&labelColor=030014" />
 <img src="https://img.shields.io/badge/FOCUS-AI_%26_FRONTEND-e0aaff?style=for-the-badge&labelColor=030014" />
 <img src="https://img.shields.io/badge/STATUS-BUILDING_THE_FUTURE-7de3ff?style=for-the-badge&labelColor=030014" />
-
+  
 <img src="https://komarev.com/ghpvc/?username=thehajayadewa&label=PROFILE+VIEWS&color=9d4edd&style=for-the-badge&labelColor=030014" />
 
 </div>
