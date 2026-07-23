@@ -88,25 +88,9 @@ contact: tech86460@gmail.com
 
 <br/>
 
-<div align="center">
-
-### 🐍 CONTRIBUTION.GRID
-
-<!--START_SECTION:snake-->
-<img src="https://raw.githubusercontent.com/thehajayadewa/thehajayadewa/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-<!--END_SECTION:snake-->
-
-</div>
 
 <br/>
 
-<div align="center">
-
-### 🏆 TROPHY.CASE
-
-<img src="https://github-profile-trophy.vercel.app/?username=thehajayadewa&theme=radical&no-frame=true&row=1&margin-w=15&column=6" />
-
-</div>
 
 <br/>
 
